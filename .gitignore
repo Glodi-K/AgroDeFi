@@ -1,0 +1,73 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Production builds
+/build
+/dist
+/.next
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Database
+*.db
+*.sqlite
+
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Blockchain & Crypto (IMPORTANT)
+*.json
+!package*.json
+!tsconfig.json
+!tailwind.config.js
+!vite.config.ts
+!postcss.config.cjs
+
+# Ganache & Blockchain data
+ganache-config.json
+auto-config.json
+roles-config.json
+
+# Private keys & sensitive data
+*private*
+*secret*
+*key*
+*wallet*
+
+# Contracts artifacts (trop volumineux)
+artifacts/
+cache/

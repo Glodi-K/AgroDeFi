@@ -1,0 +1,40 @@
+{
+  "name": "microcredit-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start:with-mongo": "concurrently \"mongod\" \"node index.js\"",
+    "test": "jest",
+    "ganache": "ganache-cli -m \"test test test test test test test test test test test junk\" -p 7545 --networkId 5777 --accounts 10 --defaultBalanceEther 100",
+    "setup-ganache": "node setup-ganache.js",
+    "setup-roles": "node setup-roles.js",
+    "blockchain": "node setup-roles.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "ethers": "^6.11.1",
+    "express": "^5.1.0",
+    "ganache-cli": "^6.12.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.13.2",
+    "nodemailer": "^7.0.5",
+    "solc": "^0.8.30",
+    "web3": "^1.10.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.0.0",
+    "@types/jest": "^29.5.2",
+    "concurrently": "^8.2.0",
+    "hardhat": "^2.25.0",
+    "jest": "^29.6.1",
+    "mongodb-memory-server": "^8.12.1"
+  }
+}
