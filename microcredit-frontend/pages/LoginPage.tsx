@@ -77,6 +77,7 @@ const LoginPage: React.FC = () => {
           break;
         case 'financeur':
           setUserData({
+            id: user.id,
             fullName: user.nom,
             email: user.email,
             phoneNumber: user.telephone || '',

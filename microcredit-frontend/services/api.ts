@@ -41,6 +41,8 @@ export interface PretData {
   financeurId?: string;
   tauxInteret?: number;
   description?: string;
+  statut?: string;
+  motifRejet?: string;
 }
 
 export interface Utilisateur {
@@ -48,6 +50,7 @@ export interface Utilisateur {
   nom: string;
   email: string;
   telephone?: string;
+  adresse?: string;
   typeUtilisateur: string;
   dateInscription: string;
   farmLocation?: string;
@@ -73,6 +76,8 @@ export interface Pret {
   statut: string;
   montantRembourse?: number;
   tauxInteret?: number;
+  dateApprobation?: string;
+  dateRejet?: string;
   // Anciens champs pour compatibilité
   nom?: string;
   responsable?: string;
@@ -80,6 +85,7 @@ export interface Pret {
   telephone?: string;
   culture?: string;
   description?: string;
+  emprunteur?: string;
 }
 
 export const pretService = {

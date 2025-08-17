@@ -18,6 +18,7 @@ export interface FarmerData {
 
 // Définition du type pour les données utilisateur financeur
 export interface FinanceurData {
+  id?: string;
   fullName: string;
   email: string;
   phoneNumber: string;
@@ -27,6 +28,7 @@ export interface FinanceurData {
 
 // Définition du type pour les données utilisateur administrateur
 export interface AdminData {
+  id?: string;
   fullName: string;
   email: string;
   phoneNumber: string;
@@ -36,6 +38,7 @@ export interface AdminData {
 
 // Définition du type pour les données utilisateur prêteur
 export interface PreteurData {
+  id?: string;
   fullName: string;
   email: string;
   phoneNumber: string;

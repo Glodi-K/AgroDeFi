@@ -13,7 +13,7 @@ AgroDeFi est une plateforme de microfinance décentralisée qui connecte les agr
 
 1. **Cloner le projet**
 ```bash
-git clone https://github.com/votre-utilisateur/AgroDeFi.git
+git clone https://github.com/Glodi-K/AgroDeFi.git
 cd AgroDeFi
 ```
 
